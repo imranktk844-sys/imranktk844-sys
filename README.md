@@ -1,30 +1,22 @@
-![Muhammad Imran — terminal-style DevOps and networking profile](assets/terminal-profile.svg)
+![Muhammad Imran — DevOps, Linux and Networking](assets/visual-cover.svg)
 
-I'm a Computer Science student focused on Linux, networking and CI/CD. My projects come with something you can check yourself: a working demo, a test command or a CI run.
+[**Portfolio ↗**](https://muhammad-imran-sec.netlify.app/) · [**LinkedIn ↗**](https://www.linkedin.com/in/muhammad-imran-447070383/)
 
-[**Portfolio ↗**](https://muhammad-imran-sec.netlify.app/) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/muhammad-imran-447070383/)
+## Selected projects
 
-## `$ ls projects/`
+<table>
+<tr>
+<td valign="top" width="50%"><a href="https://github.com/imranktk844-sys/devsecops-cicd-webapp"><img src="assets/visual-cicd.svg" width="480" alt="DevSecOps CI/CD Web App. Flask and Nginx in Docker Compose. Tests, image build and Trivy scan passed on a pull request." /></a><br/><a href="https://github.com/imranktk844-sys/devsecops-cicd-webapp">Source ↗</a> · <a href="https://github.com/imranktk844-sys/devsecops-cicd-webapp/actions/runs/50298500712">Passing CI run ↗</a></td>
+<td valign="top" width="50%"><a href="https://github.com/imranktk844-sys/slo-guard"><img src="assets/visual-slo.svg" width="480" alt="SLO Guard. Python release gate for availability and p95 latency. Run the same sample with different thresholds." /></a><br/><a href="https://github.com/imranktk844-sys/slo-guard">Source ↗</a> · <a href="https://github.com/imranktk844-sys/slo-guard#try-it-locally">Run demo ↗</a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><a href="https://muhammad-imran-sec.netlify.app/#projects"><img src="assets/visual-subnet.svg" width="480" alt="IPv4 Subnet Planner. Split a CIDR block and inspect usable host ranges in a browser." /></a><br/><a href="https://muhammad-imran-sec.netlify.app/#projects">Open interactive demo ↗</a></td>
+<td valign="top" width="50%"><a href="https://github.com/imranktk844-sys/embedded-temperature-monitor"><img src="assets/visual-embedded.svg" width="480" alt="Embedded Temperature Monitor. C++17 moving-average temperature alarm. Host tests passed; hardware not tested." /></a><br/><a href="https://github.com/imranktk844-sys/embedded-temperature-monitor">Source ↗</a> · <a href="https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md">Project report ↗</a></td>
+</tr>
+</table>
 
-### [`devsecops-cicd-webapp`](https://github.com/imranktk844-sys/devsecops-cicd-webapp)
-A Flask service behind Nginx, packaged with Docker Compose. Tests, the image build and a Trivy scan passed on the PR. No production deployment was run. [View the CI run →](https://github.com/imranktk844-sys/devsecops-cicd-webapp/actions/runs/50298500712)
+## Toolbox
 
-### [`slo-guard`](https://github.com/imranktk844-sys/slo-guard)
-An offline Python release gate for HTTP availability and p95 latency. Run this from the repo root with Python 3.10+:
-
-```bash
-python guard.py sample.csv --minimum 10
-```
-
-The sample passes at the default 300 ms limit and fails at 150 ms despite 100% availability. [Demo and test commands →](https://github.com/imranktk844-sys/slo-guard#try-it-locally)
-
-### [`ipv4-subnet-planner`](https://muhammad-imran-sec.netlify.app/#projects)
-A browser-based CIDR planner that splits networks and shows usable host ranges. [Try it from the portfolio →](https://muhammad-imran-sec.netlify.app/#projects)
-
-**Also built:** [Embedded Temperature Monitor](https://github.com/imranktk844-sys/embedded-temperature-monitor), a C++17 room-temperature alarm with [host tests and hardware test limits](https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md).
-
-## `$ cat toolbox.txt`
-
-![Linux, Docker, GitHub Actions, Python, C++17 and Wireshark](assets/tech-badges.svg)
-
-Linux · Docker Compose · GitHub Actions · Python · C++17 · Wireshark
+**Infrastructure** · Linux, Docker Compose, Nginx  
+**Build & test** · GitHub Actions, pytest, Trivy  
+**Code & networking** · Python, JavaScript, C++17, Wireshark

@@ -1,33 +1,37 @@
-![Muhammad Imran — Engineering portfolio](assets/profile-banner.svg)
+![Muhammad Imran — DevOps, Linux and Networking](assets/profile-pipeline.svg)
 
-**Computer Science student · DevOps, Linux & networking**
+**Computer Science student building practical DevOps and networking projects.** My focus is making software easier to run, test and troubleshoot.
 
-I build small projects that are easy to run, test, and explain. My recent work covers CI/CD, service reliability, subnetting, and an embedded temperature monitor.
+[View portfolio](https://muhammad-imran-sec.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/muhammad-imran-447070383/)
 
-[Portfolio](https://muhammad-imran-sec.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-imran-447070383/)
+## Featured work
 
-## Selected projects
+### 01 · DevSecOps CI/CD Web App
+Flask and Nginx run together with Docker Compose. On the pull request, pytest, the Docker image build and the Trivy scan passed. No deployment was run.
 
-[![Containerized Web App & CI/CD](assets/project-cicd.svg)](https://github.com/imranktk844-sys/devsecops-cicd-webapp)
-
-Flask behind Nginx with Docker Compose. Tests, image build, and vulnerability scan passed on a pull request; no deployment was run.
-
+**Docker Compose · Flask · GitHub Actions**  
 [Source code](https://github.com/imranktk844-sys/devsecops-cicd-webapp) · [Passing CI run](https://github.com/imranktk844-sys/devsecops-cicd-webapp/actions/runs/50298500712)
 
-[![Embedded Temperature Monitor](assets/project-embedded.svg)](https://github.com/imranktk844-sys/embedded-temperature-monitor)
+### 02 · SLO Guard
+An offline Python CLI checks HTTP availability and p95 latency against reliability targets. The repo includes a runnable demo so you can see what passes and what fails.
 
-A four-sample moving average drives a temperature alarm. Ten core and adapter checks passed; no physical board test yet.
+**Python · Service reliability · Release checks**  
+[Source code and demo](https://github.com/imranktk844-sys/slo-guard)
 
-[Source code](https://github.com/imranktk844-sys/embedded-temperature-monitor) · [Project report](https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md) · [Run the host checks](https://github.com/imranktk844-sys/embedded-temperature-monitor#run-the-host-demo-and-tests)
+### 03 · Embedded Temperature Monitor
+A C++17 moving-average alarm with an ESP32/TMP36 adapter. Core and adapter checks passed on a host machine; the physical board was not tested.
 
-[![SLO Guard](assets/project-slo.svg)](https://github.com/imranktk844-sys/slo-guard)
+**C++17 · Embedded systems · Host testing**  
+[Source code](https://github.com/imranktk844-sys/embedded-temperature-monitor) · [Project report](https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md)
 
-An offline Python release gate that checks HTTP availability and p95 latency against reliability targets.
+### 04 · IPv4 Subnet Planner
+An interactive CIDR calculator for splitting networks and finding usable host ranges.
 
-[Source code and demo](https://github.com/imranktk844-sys/slo-guard) · [More projects in the portfolio](https://muhammad-imran-sec.netlify.app/#projects)
+**JavaScript · IPv4 · Subnetting**  
+[Try the demo from my portfolio](https://muhammad-imran-sec.netlify.app/#projects)
 
-## Technology badges
+## Tools I use
 
-![Linux, Docker, GitHub Actions, Python, C++17, Wireshark](assets/tech-badges.svg)
+![Linux, Docker, GitHub Actions, Python, C++17 and Wireshark](assets/tech-badges.svg)
 
 Linux · Docker Compose · GitHub Actions · Python · C++17 · Wireshark

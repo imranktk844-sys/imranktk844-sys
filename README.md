@@ -1,36 +1,26 @@
-![Muhammad Imran — DevOps, Linux and Networking](assets/profile-pipeline.svg)
+![Muhammad Imran — DevOps and network engineering](assets/engineering-cover.svg)
 
-**Computer Science student building practical DevOps and networking projects.** My focus is making software easier to run, test and troubleshoot.
+I'm a Computer Science student focused on **Linux, CI/CD, and networking**. I build tools that make it easier to verify deployments and troubleshoot systems, then document how to reproduce the results.
 
-[View portfolio](https://muhammad-imran-sec.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/muhammad-imran-447070383/)
+[**Portfolio ↗**](https://muhammad-imran-sec.netlify.app/) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/muhammad-imran-447070383/)
 
-## Featured work
+## Selected projects
 
-### 01 · DevSecOps CI/CD Web App
-Flask and Nginx run together with Docker Compose. On the pull request, pytest, the Docker image build and the Trivy scan passed. No deployment was run.
+### [DevSecOps CI/CD Web App](https://github.com/imranktk844-sys/devsecops-cicd-webapp)
+A Flask service behind Nginx, packaged with Docker Compose. GitHub Actions ran pytest, built the image, and passed a Trivy scan on the PR. No production deploy was run.  
+[View the passing CI run →](https://github.com/imranktk844-sys/devsecops-cicd-webapp/actions/runs/50298500712)
 
-**Docker Compose · Flask · GitHub Actions**  
-[Source code](https://github.com/imranktk844-sys/devsecops-cicd-webapp) · [Passing CI run](https://github.com/imranktk844-sys/devsecops-cicd-webapp/actions/runs/50298500712)
+### [SLO Guard](https://github.com/imranktk844-sys/slo-guard)
+A Python release gate for availability and p95 latency. Its sample demonstrates how a release can fail the latency target even when every request succeeds.  
+[Run the demo →](https://github.com/imranktk844-sys/slo-guard#try-it-locally)
 
-### 02 · SLO Guard
-An offline Python CLI checks HTTP availability and p95 latency against reliability targets. The repo includes a runnable demo so you can see what passes and what fails.
+### [IPv4 Subnet Planner](https://muhammad-imran-sec.netlify.app/#projects)
+A browser-based CIDR planner that splits networks and shows each subnet’s usable host range.  
+[Open the interactive demo from the portfolio →](https://muhammad-imran-sec.netlify.app/#projects)
 
-**Python · Service reliability · Release checks**  
-[Source code and demo](https://github.com/imranktk844-sys/slo-guard)
+**Also built:** [Embedded Temperature Monitor](https://github.com/imranktk844-sys/embedded-temperature-monitor), a C++17 room-temperature alarm with verified host tests. [Project report and hardware test limits →](https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md)
 
-### 03 · Embedded Temperature Monitor
-A C++17 moving-average alarm with an ESP32/TMP36 adapter. Core and adapter checks passed on a host machine; the physical board was not tested.
-
-**C++17 · Embedded systems · Host testing**  
-[Source code](https://github.com/imranktk844-sys/embedded-temperature-monitor) · [Project report](https://github.com/imranktk844-sys/embedded-temperature-monitor/blob/main/PROJECT_REPORT.md)
-
-### 04 · IPv4 Subnet Planner
-An interactive CIDR calculator for splitting networks and finding usable host ranges.
-
-**JavaScript · IPv4 · Subnetting**  
-[Try the demo from my portfolio](https://muhammad-imran-sec.netlify.app/#projects)
-
-## Tools I use
+## Toolbox
 
 ![Linux, Docker, GitHub Actions, Python, C++17 and Wireshark](assets/tech-badges.svg)
 

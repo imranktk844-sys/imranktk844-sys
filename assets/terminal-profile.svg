@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Imran — dark terminal portfolio</title>
+<desc id="desc">A terminal window introduces Muhammad Imran, with a preview of the SLO Guard sample: 100 percent availability and p95 latency of 190 milliseconds.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d29"/><stop offset="1" stop-color="#0c1420"/></linearGradient></defs>
+<style>.cursor{animation:blink 4s step-end infinite}@keyframes blink{85%{opacity:.28}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect x="1" y="1" width="958" height="292" rx="20" fill="url(#bg)" stroke="#344559" stroke-width="2"/>
+<rect x="12" y="12" width="936" height="42" rx="10" fill="#192739"/>
+<g fill="#7188a4"><circle cx="34" cy="33" r="4"/><circle cx="49" cy="33" r="4"/><circle cx="64" cy="33" r="4"/></g>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="480" y="39" fill="#c8d7e8" text-anchor="middle" font-size="17" letter-spacing="1.7">IMRAN / ENGINEERING PROFILE</text>
+<text x="43" y="105" fill="#84efc0" font-size="23"><tspan>imran@portfolio:~$</tspan><tspan dx="12" fill="#dce7f4">whoami</tspan></text>
+<text x="41" y="168" fill="#f3f7fd" font-size="48" font-weight="700" letter-spacing="-2">Muhammad Imran</text>
+<text x="44" y="213" fill="#b7cce0" font-size="23">DevOps  /  Linux  /  Networking</text>
+<rect class="cursor" x="45" y="241" width="13" height="21" rx="1" fill="#84efc0"/>
+<path d="M68 252H504" stroke="#354960" stroke-width="1" stroke-dasharray="2 6" fill="none"/>
+<rect x="575" y="79" width="350" height="177" rx="12" fill="#121f2d" stroke="#3a5267"/>
+<text x="596" y="112" fill="#9fc3e7" font-size="17" letter-spacing="1.2">SLO GUARD / SAMPLE</text>
+<path d="M595 127H904" stroke="#354960" fill="none"/>
+<text x="597" y="159" fill="#c2d3e5" font-size="20">availability</text>
+<text x="900" y="159" fill="#eef5fc" font-size="20" text-anchor="end">100%</text>
+<text x="597" y="195" fill="#c2d3e5" font-size="20">p95 latency</text>
+<text x="900" y="195" fill="#eef5fc" font-size="20" text-anchor="end">190 ms</text>
+<text x="597" y="231" fill="#84efc0" font-size="16">Synthetic data · local demo</text>
+</g>
+</svg>

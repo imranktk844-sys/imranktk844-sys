@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Imran — DevOps and network engineering</title>
+<desc id="desc">Editorial profile cover with a simple network diagram and subtle engineering grid.</desc>
+<style>
+.paper{fill:#f6f8fc}.outline{stroke:#d8e1ef}.grid{stroke:#dae4f2}.ink{fill:#132749}.secondary{fill:#344969}.accent{fill:#174ed1}.line{fill:none;stroke:#2259d5}.node{fill:#e8effd;stroke:#2259d5}.accent-dot{fill:#2259d5}
+@media (prefers-color-scheme: dark){.paper{fill:#101a2a}.outline{stroke:#304365}.grid{stroke:#243652}.ink{fill:#f1f5ff}.secondary{fill:#c2cee1}.accent{fill:#a9c2ff}.line{stroke:#8aafff}.node{fill:#152b50;stroke:#8aafff}.accent-dot{fill:#8aafff}}
+</style>
+<defs>
+<pattern id="draftgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path class="grid" d="M0 24V0H24" fill="none"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="958" height="228" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect class="paper" width="960" height="230"/>
+<rect x="638" width="322" height="230" fill="url(#draftgrid)"/>
+<path class="outline" d="M638 0V230" fill="none"/>
+<rect class="accent" x="0" y="0" width="8" height="230"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<text class="accent" x="43" y="58" font-size="18" font-weight="700" letter-spacing="2">ENGINEERING PORTFOLIO</text>
+<text class="ink" x="42" y="125" font-size="58" font-weight="750" letter-spacing="-2">Muhammad Imran</text>
+<text class="secondary" x="45" y="175" font-size="29" font-weight="500">DevOps &amp; network engineering</text>
+</g>
+<path class="line" d="M714 115h79m18-12 52-49m-52 73 52 49m14-116v109" stroke-width="2.25"/>
+<path class="line" d="M714 115v61h148M714 115V54h148" stroke-width="1" stroke-dasharray="4 6" opacity=".5"/>
+<g class="node" stroke-width="2.25"><rect x="701" y="102" width="26" height="26" rx="5"/><rect x="783" y="98" width="34" height="34" rx="7"/><circle cx="877" cy="54" r="12"/><circle cx="877" cy="176" r="12"/></g>
+<g class="accent-dot"><circle cx="714" cy="115" r="3.5"/><circle cx="800" cy="115" r="5"/><circle cx="877" cy="54" r="3.5"/><circle cx="877" cy="176" r="3.5"/></g>
+</g>
+<rect class="outline" x="1" y="1" width="958" height="228" rx="15" fill="none"/>
+</svg>

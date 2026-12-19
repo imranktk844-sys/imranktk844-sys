@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Imran | DevOps and Networking</title>
+<desc id="desc">A dark-teal banner with a simple build, test and verify pipeline diagram.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101f34"/><stop offset="1" stop-color="#0b3540"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" fill="none" stroke="#89e9d2" opacity=".12"/></pattern></defs>
+<style>.pulse{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.42}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect x="1" y="1" width="958" height="242" rx="22" fill="url(#bg)" stroke="#356472" stroke-width="2"/>
+<path d="M592 2H938Q958 2 958 22V222Q958 242 938 242H592Z" fill="url(#grid)"/>
+<rect x="46" y="48" width="28" height="4" rx="2" fill="#8ef4c9"/>
+<text x="86" y="58" fill="#8ef4c9" font-family="sans-serif" font-weight="700" font-size="21" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+<text x="44" y="125" fill="#f4faff" font-family="sans-serif" font-weight="700" font-size="54">Muhammad Imran</text>
+<text x="47" y="180" fill="#c9e5eb" font-family="sans-serif" font-size="29">DevOps · Linux · Networking</text>
+<path d="M652 107H884" fill="none" stroke="#80cbbd" stroke-width="4"/>
+<g fill="#122e40" stroke="#9ae9d7" stroke-width="3"><circle cx="652" cy="107" r="26"/><circle cx="768" cy="107" r="26"/><circle cx="884" cy="107" r="26"/></g>
+<g class="pulse" fill="none" stroke="#a1fbd8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M643 102l-5 5 5 5m18-10 5 5-5 5m-6-13-6 16"/><path d="M759 108l6 6 12-14"/><path d="M876 108l5 5 11-13"/></g>
+<g fill="#d5eef2" font-family="sans-serif" font-size="20" text-anchor="middle"><text x="652" y="168">Build</text><text x="768" y="168">Test</text><text x="884" y="168">Verify</text></g>
+</svg>

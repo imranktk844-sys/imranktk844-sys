@@ -1,4 +1,4 @@
-# Muhammad Imran
+![Muhammad Imran — Engineering portfolio](assets/profile-banner.svg)
 
 **Computer Science student · DevOps, Linux & networking**
 
@@ -15,4 +15,8 @@ I build small projects that are easy to run, test, and explain. My recent work c
 | [SLO Guard](https://github.com/imranktk844-sys/slo-guard) | A Python CLI that evaluates availability and p95 latency against a reliability target. |
 | [IPv4 Subnet Planner](https://muhammad-imran-sec.netlify.app/#projects) | Offline subnet splitting and usable host ranges, with source linked from the portfolio. |
 
-**Tools I use:** Python · C++17 · Linux · Docker Compose · GitHub Actions · pytest · Wireshark
+## Technology badges
+
+![Linux, Docker, GitHub Actions, Python, C++17, Wireshark](assets/tech-badges.svg)
+
+Linux · Docker Compose · GitHub Actions · Python · C++17 · Wireshark
